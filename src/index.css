@@ -1,0 +1,455 @@
+body {
+    margin: 0;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+ul {
+    display: none;
+}
+
+.title {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    text-align: center;
+    font-size: 30px;
+    color: teal;
+
+}
+
+/* --------------HEADER----------------- */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 15px 40px;
+    background-color: teal;
+    color: white;
+}
+
+.header .logo a {
+    font-size: 30px;
+    cursor: pointer;
+    text-decoration: none;
+    color: white;
+    padding: 10px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+
+}
+
+.header ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    padding: 10px;
+    font-size: 20px;
+}
+
+.header ul li a {
+    text-decoration: none;
+    color: white;
+    padding: 10px;
+    cursor: pointer;
+}
+
+.header ul li a:hover {
+    font-weight: bold;
+    border: 1px solid white;
+    border-radius: 10px;
+}
+
+@media screen and (max-width: 768px) {
+    .header {
+        display: grid;
+        grid-template-columns: 1fr;
+
+    }
+
+    .header ul {
+        margin: auto;
+        margin-top: 20px;
+    }
+}
+
+/* ---------FOOTER------------ */
+footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    background-color: teal;
+    color: aliceblue;
+    padding: 30px;
+}
+
+footer .logo a {
+    font-size: 30px;
+    cursor: pointer;
+    text-decoration: none;
+    color: white;
+    padding: 10px;
+
+}
+
+footer p {
+    font-size: small;
+    margin-bottom: 0px;
+}
+
+/*------------ABOUT------------------*/
+.about {
+    min-height: 100vh;
+    border-top: 3px solid teal;
+    border-bottom: 3px solid teal;
+}
+
+.about .aboutBody {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    padding: 20px 50px;
+}
+
+.about .aboutBody .right,
+.about .aboutBody .left {
+    width: 40%;
+}
+
+.about .aboutBody .right img {
+    width: 100%;
+    filter: drop-shadow(4px 4px 9px #000a);
+    padding: 0;
+    margin: 0;
+}
+
+.about .aboutBody .left h3 {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 20px;
+    font-weight: 100;
+}
+
+.about .aboutBody .left p {
+    margin-bottom: 50px;
+}
+
+.about .aboutBody .left button {
+    padding: 10px 20px;
+    border: none;
+    background-color: teal;
+    color: white;
+    cursor: pointer;
+    border-radius: 10px;
+
+}
+
+.about .aboutBody .left button:hover {
+    background-color: white;
+    transition: 0.5s;
+    color: teal;
+    border: 1px solid teal;
+
+}
+
+.about .aboutBody .left button a {
+    color: aliceblue;
+}
+
+.about .aboutBody .left button:hover a {
+    color: teal;
+}
+
+@keyframes hphoto {
+    0% {
+        transform: translate(1px, 1px) rotate(0deg);
+    }
+
+    10% {
+        transform: translate(-1px, -2px) rotate(-1deg);
+    }
+
+    20% {
+        transform: translate(-3px, 0px) rotate(1deg);
+    }
+
+    30% {
+        transform: translate(3px, 2px) rotate(0deg);
+    }
+
+    40% {
+        transform: translate(1px, -1px) rotate(1deg);
+    }
+
+    50% {
+        transform: translate(-1px, 2px) rotate(-1deg);
+    }
+
+    60% {
+        transform: translate(-3px, 1px) rotate(0deg);
+    }
+
+    70% {
+        transform: translate(3px, 1px) rotate(-1deg);
+    }
+
+    80% {
+        transform: translate(-1px, -1px) rotate(1deg);
+    }
+
+    90% {
+        transform: translate(1px, 2px) rotate(0deg);
+    }
+
+    100% {
+        transform: translate(1px, -2px) rotate(-1deg);
+    }
+}
+
+.about .aboutBody .right img {
+    animation-name: hphoto;
+    animation-duration: 1s;
+    animation-iteration-count: infinite;
+}
+
+@media screen and (max-width: 768px) {
+    .about {
+        height: auto;
+    }
+
+    .about .aboutBody {
+        flex-direction: column-reverse;
+
+    }
+
+    .about .aboutBody .right,
+    .about .aboutBody .left {
+        width: 80%;
+    }
+}
+
+/*---------------------JOB CARD---------------------------*/
+.allJobs {
+    min-height: 100vh;
+    border-bottom: 3px solid teal;
+}
+
+.allJobs .input {
+    display: grid;
+    grid-template-columns: 1fr;
+    padding: 50px;
+}
+
+.allJobs input {
+    padding: 10px 30px;
+    border: 2px solid teal;
+    border-radius: 10px;
+
+}
+
+.jobs {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 10px;
+    padding: 10px;
+}
+/*-------------------CARD-----------------*/
+
+.jobCard {
+    background-color: whitesmoke;
+    border: 1px solid teal;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.jobCard:hover {
+    box-shadow: 1px 1px 10px gray;
+}
+
+.jobCard button {
+    padding: 10px 20px;
+    border: none;
+    background-color: teal;
+    color: white;
+    cursor: pointer;
+    border-radius: 10px;
+}
+
+.jobCard button a {
+    text-decoration: none;
+    color: white;
+}
+
+.jobCard button:hover a {
+    color: teal;
+}
+
+
+.jobCard button:hover,
+.btn:hover {
+    background-color: white;
+    transition: 0.5s;
+    color: teal;
+    border: 1px solid teal;
+}
+
+.jobCard img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/*---------------SINGLE JOP--------------------*/
+.jobDetails {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    padding: 40px;
+    max-width: 1200px;
+    margin: auto;
+    background-color: #f9f9f9;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+}
+
+.jobDetails .right {
+    flex: 1 1 300px;
+    text-align: center;
+}
+
+.jobDetails .right img {
+    max-width: 200px;
+    height: auto;
+    border-radius: 10px;
+}
+
+.jobDetails .left {
+    flex: 2 1 600px;
+}
+
+.jobDetails .left h1 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.jobDetails .info p {
+    margin: 8px 0;
+    font-size: 16px;
+}
+
+.jobDetails .description {
+    margin-top: 25px;
+    padding-top: 10px;
+    border-top: 1px solid #ccc;
+}
+
+.jobDetails .description h2 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.jobDetails .description div {
+    line-height: 1.6;
+    color: #333;
+}
+
+.jobDetails .buttons {
+    margin-top: 30px;
+    display: flex;
+    gap: 15px;
+}
+
+.jobDetails button {
+    padding: 10px 20px;
+    border: none;
+    background-color: teal;
+    color: white;
+    cursor: pointer;
+    border-radius: 10px;
+}
+
+.jobDetails button a {
+    text-decoration: none;
+    color: white;
+}
+
+.jobDetails button:hover a {
+    color: teal;
+}
+
+
+.jobDetails button:hover,
+.btn:hover {
+    background-color: white;
+    transition: 0.5s;
+    color: teal;
+    border: 1px solid teal;
+}
+
+/*------------------CONTACT---------------------------*/
+.contact-page {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    border: 1px solid teal;
+}
+
+.contact-page h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 25px;
+}
+
+.contact-info p {
+    font-size: 16px;
+    margin: 8px 0;
+    color: #555;
+}
+
+.contact-info strong {
+    color: #222;
+}
+
+form input,
+form textarea {
+    width: 100%;
+    padding: 12px 15px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 15px;
+    transition: border-color 0.3s ease;
+}
+
+form input:focus,
+form textarea:focus {
+    border-color: teal;
+    outline: none;
+}
+
+form button {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    background-color: teal;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+form button:hover {
+    background-color: white;
+    transition: 0.5s;
+    color: teal;
+    border: 1px solid teal;
+}
